@@ -142,3 +142,38 @@
 [J. Машинки (AB)]
 
 [K. Strategy tetris]
+
+
+
+
+
+
+---
+
+<br><br>
+---
+
+
+## Домашняя работа №5. ДВОИЧНОЕ ДЕРЕВО ПОИСКА. Ссылки на файлы.
+
+[A. Высота дерева](./DZ_BINARY_TREE/A_binary_tree.py)
+
+[B. Количество уровней](./DZ_BINARY_TREE/B_cnt_level.py)
+
+[C. Количество элементов](./DZ_BINARY_TREE/C_cnt_el.py)
+
+[D. Второй максимум](./DZ_BINARY_TREE/D_second_max.py)
+
+[E. Обход](./DZ_BINARY_TREE/E_obhod.py)
+
+[F. Вывод листьев](./DZ_BINARY_TREE/F_vivod_listev.py)
+
+[G. Вывод развилок](./DZ_BINARY_TREE/G_vivod_razvolik.py)
+
+[H. Вывод веток](./DZ_BINARY_TREE/H_vivod_vetok.py)
+
+[I. Сбалансированность](./DZ_BINARY_TREE/I_sbalansirovannost.py)
+
+[J. Частоты элементов](./DZ_BINARY_TREE/J_chastoti_elementov.py)
+
+[K. Следующий](./DZ_BINARY_TREE/K_the_next.py)
