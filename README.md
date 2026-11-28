@@ -156,9 +156,9 @@
 
 ## Домашняя работа №5. ДВОИЧНОЕ ДЕРЕВО ПОИСКА. Ссылки на файлы.
 
-[A. Высота дерева](./DZ_BINARY_TREE/A_binary_tree.py)
+[A. Бинарное дерево (вставка, поиск, удаление)](./DZ_BINARY_TREE/A_binary_tree.py)
 
-[B. Количество уровней](./DZ_BINARY_TREE/B_cnt_level.py)
+[B. Количество уровней дерева](./DZ_BINARY_TREE/B_cnt_level.py)
 
 [C. Количество элементов](./DZ_BINARY_TREE/C_cnt_el.py)
 
@@ -174,6 +174,6 @@
 
 [I. Сбалансированность](./DZ_BINARY_TREE/I_sbalansirovannost.py)
 
-[J. Частоты элементов](./DZ_BINARY_TREE/J_chastoti_elementov.py)
+[J. Частоты появления элементов](./DZ_BINARY_TREE/J_chastoti_elementov.py)
 
 [K. Следующий](./DZ_BINARY_TREE/K_the_next.py)
