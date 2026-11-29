@@ -177,3 +177,43 @@
 [J. Частоты появления элементов](./DZ_BINARY_TREE/J_chastoti_elementov.py)
 
 [K. Следующий](./DZ_BINARY_TREE/K_the_next.py)
+
+
+
+
+
+
+
+
+
+---
+
+<br><br>
+---
+
+
+## Домашняя работа №6. ГРАФЫ. Ссылки на файлы.
+
+[A. Проверка на неориентированность](./DZ_GRAPHS/A_check_for_unorientedness.py)
+
+[B. Истоки и стоки](./DZ_GRAPHS/B_istoki_and_stoki.py)
+
+[C. Полный граф](./DZ_GRAPHS/C_polniy_graf.py)
+
+[D. Обход в глубину](./DZ_GRAPHS/D_DFS.py)
+
+[E. Компоненты связности](./DZ_GRAPHS/E_komponent_svyaznosti.py)
+
+[F. Есть ли цикл?](./DZ_GRAPHS/F_cycle.py)
+
+[G. Дерево?](./DZ_GRAPHS/G_tree.py)
+
+[H. путь](./DZ_GRAPHS/H_put.py)
+
+[I. Один конь](./DZ_GRAPHS/I_one_horse.py)
+
+[J. Топологическая сортировка](./DZ_GRAPHS/J_topology.py)
+
+## Дополнительные задания №46. Ссылки на файлы.
+
+[L. Получи дерево](./DZ_GRAPHS/L_polychi_tree.py)
