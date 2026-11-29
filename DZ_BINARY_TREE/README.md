@@ -61,6 +61,7 @@ PRINTTREE
 ```
 
 #### Выходные данные
+```
 DONE
 DONE
 DONE
