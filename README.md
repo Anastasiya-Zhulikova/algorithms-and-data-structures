@@ -214,6 +214,41 @@
 
 [J. Топологическая сортировка](./DZ_GRAPHS/J_topology.py)
 
-## Дополнительные задания №46. Ссылки на файлы.
+## Дополнительные задания №6. Ссылки на файлы.
 
 [L. Получи дерево](./DZ_GRAPHS/L_polychi_tree.py)
+
+
+
+---
+
+<br><br>
+---
+
+
+
+## Домашняя работа №7. ВЗВЕШЕННЫЕ ГРАФЫ. Ссылки на файлы.
+
+[A. Дейкстра](./DZ_VZVESHENNIE_GRAPHS/A_dijkstra.py)
+
+[B. Алгоритм Дейкстры за MlogN](./DZ_VZVESHENNIE_GRAPHS/B_dijkstra_heap.py)
+
+[C. Дейкстра: восстановление пути](./DZ_VZVESHENNIE_GRAPHS/C_vosstanovlenie.py)
+
+[D. Заправки](./DZ_VZVESHENNIE_GRAPHS/D_zapravki.py)
+
+[E. Автобусы](./DZ_VZVESHENNIE_GRAPHS/E_avtobusi.py)
+
+[F. Флойд вместо Дейкстры](./DZ_VZVESHENNIE_GRAPHS/F_floyd.py)
+
+[G. Самый короткий путь](./DZ_VZVESHENNIE_GRAPHS/G_samiy_korotkiy_put.py)
+
+[H. Транзитивное замыкание](./DZ_VZVESHENNIE_GRAPHS/H_tranzitivnoe_zamikanie.py)
+
+[I. Столовая](./DZ_VZVESHENNIE_GRAPHS/I_stolovaya.py)
+
+## Дополнительные задания №7. Ссылки на файлы.
+
+[J. Кратчайший путь (AB)](./DZ_VZVESHENNIE_GRAPHS/J_kratchayshiy_put.py)
+
+[K. Домой на электричках](./DZ_VZVESHENNIE_GRAPHS/K_domoy_na_elektrichkah.py)
